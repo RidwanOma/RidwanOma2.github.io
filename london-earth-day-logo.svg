@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title description">
+  <title id="title">London Earth Day logo</title>
+  <desc id="description">A green globe with London landmarks and a leaf.</desc>
+  <circle cx="90" cy="90" r="78" fill="#fff" stroke="#145e70" stroke-width="7"/>
+  <path d="M23 92c19-12 39-16 67-10 25 5 43 1 67-12" fill="none" stroke="#49a66a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M24 106c23 13 45 18 68 15 23-2 42-11 64-27" fill="none" stroke="#49a66a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M52 81V62h12v19h8V51h12v30h8V68h10v13h10V58h12v23h6v24H46V81z" fill="#145e70"/>
+  <path d="M79 51V39h10v12h-10zm5-14c-9-9-5-18 5-21 10 3 14 12 5 21z" fill="#ee7d31"/>
+  <path d="M64 62V50h5v12zm56 0V47h5v15zm-72 20V70h5v12zm70-10V60h5v12z" fill="#f4b84a"/>
+  <path d="M40 105h100v12H40z" fill="#145e70"/>
+  <path d="M90 117c-21 0-39-7-52-18 25 2 41 9 52 18zm0 0c21 0 39-7 52-18-25 2-41 9-52 18z" fill="#49a66a"/>
+  <circle cx="90" cy="90" r="78" fill="none" stroke="#145e70" stroke-width="7"/>
+</svg>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8fd0ef">
+  <meta name="description" content="Find ways to share an idea or get involved with London Earth Day activities.">
+  <title>Contact | London Earth Day</title>
+  <link rel="stylesheet" href="Main.css">
+</head>
+<body>
+  <main class="page">
+    <header class="site-header">
+      <a class="brand-logo" href="index.html" aria-label="London Earth Day home"><img src="images/london-earth-day-logo.svg" alt=""><span>London Earth Day</span></a>
+      <a class="header-link" href="environment-information.html">Environment<br>Information</a>
+      <a class="header-link" href="community.html">Community</a>
+      <a class="header-link" href="new-projects.html">New<br>projects</a>
+      <a class="header-link current-link" href="contact.html" aria-current="page">Contact</a>
+      <form class="search" role="search" action="index.html">
+        <label class="visually-hidden" for="site-search">Search the website</label>
+        <input id="site-search" name="q" type="search" placeholder="Search bar">
+        <span class="search-status visually-hidden" aria-live="polite"></span>
+      </form>
+    </header>
+
+    <section class="page-content" aria-labelledby="page-title">
+      <div class="split image-first">
+        <svg class="contact-icon" viewBox="0 0 200 200" role="img" aria-labelledby="phone-title">
+          <title id="phone-title">Telephone icon</title>
+          <path fill="#000" d="M44 40c-9 6-14 17-9 33 12 38 52 82 91 99 14 6 25 1 31-8l-8-24c-2-6-8-9-14-7l-14 5c-17-8-36-27-44-44l9-11c4-4 4-10 1-15L74 43c-3-6-10-8-16-6z"/>
+          <g fill="none" stroke="#000" stroke-width="12" stroke-linecap="round">
+            <path d="M120 38c25 5 45 25 50 50"/><path d="M118 66c11 3 19 11 22 22"/><path d="M122 12c42 8 74 40 82 82" transform="translate(-12 10)"/>
+          </g>
+        </svg>
+        <div class="panel">
+          <h1 id="page-title">Contact</h1>
+          <form class="contact-details-form" id="contact-details-form">
+            <div>
+              <label for="contact-phone">Phone number</label>
+              <input id="contact-phone" name="phone" type="tel" autocomplete="tel" placeholder="07123 456789">
+            </div>
+            <div>
+              <label for="contact-address">Address</label>
+              <input id="contact-address" name="address" type="text" autocomplete="street-address" placeholder="House number and postcode">
+            </div>
+            <div>
+              <label for="contact-email">Email address</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="name@example.com">
+            </div>
+            <button class="contact-details-submit" type="submit">Submit contact details</button>
+            <p class="contact-details-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="intro" style="margin-top:20px">Have an idea for a local environmental activity? Start by exploring the <a href="new-projects.html">project ideas</a> and <a href="community.html">community page</a>. You can adapt the suggestions to suit your neighbourhood and the people taking part.</p>
+        </div>
+      </div>
+      <div class="card-grid">
+        <article class="info-card"><h2>Share an idea</h2><p>Think about the local issue you want to address, who could help and what a small first step might look like.</p></article>
+        <article class="info-card"><h2>Plan inclusively</h2><p>Choose an accessible place and time, consider safety needs and make sure participants know what to expect.</p></article>
+      </div>
+
+      <section class="feedback-panel" id="feedback" aria-labelledby="feedback-title">
+        <div class="feedback-heading">
+          <p class="feedback-kicker">Feedback</p>
+          <h2 id="feedback-title">Share your opinion</h2>
+        </div>
+
+        <form class="feedback-form" id="feedback-form">
+          <p class="form-required-note" id="feedback-required-note">Fields marked <strong>required</strong> must be completed.</p>
+          <label for="feedback-category">Feedback category <span>(required)</span></label>
+          <select id="feedback-category" name="category" required>
+            <option value="">Choose a category</option>
+            <option value="website">Website experience</option>
+            <option value="environment">Environment information</option>
+            <option value="community">Community activities</option>
+            <option value="projects">New projects</option>
+            <option value="suggestion">Suggestion or idea</option>
+          </select>
+
+          <fieldset class="star-rating">
+            <legend>How would you rate your experience? <span>(required)</span></legend>
+            <div class="stars">
+              <input type="radio" id="star-5" name="rating" value="5" required><label for="star-5" title="5 stars"><span aria-hidden="true">&#9733;</span><span class="visually-hidden">5 stars</span></label>
+              <input type="radio" id="star-4" name="rating" value="4"><label for="star-4" title="4 stars"><span aria-hidden="true">&#9733;</span><span class="visually-hidden">4 stars</span></label>
+              <input type="radio" id="star-3" name="rating" value="3"><label for="star-3" title="3 stars"><span aria-hidden="true">&#9733;</span><span class="visually-hidden">3 stars</span></label>
+              <input type="radio" id="star-2" name="rating" value="2"><label for="star-2" title="2 stars"><span aria-hidden="true">&#9733;</span><span class="visually-hidden">2 stars</span></label>
+              <input type="radio" id="star-1" name="rating" value="1"><label for="star-1" title="1 star"><span aria-hidden="true">&#9733;</span><span class="visually-hidden">1 star</span></label>
+            </div>
+          </fieldset>
+
+          <div class="contact-fields">
+            <div>
+              <label for="feedback-email">Email address <span>(optional)</span></label>
+              <input id="feedback-email" name="email" type="email" autocomplete="email" placeholder="name@example.com">
+            </div>
+            <div>
+              <label for="feedback-phone">Phone number <span>(optional)</span></label>
+              <input id="feedback-phone" name="phone" type="tel" autocomplete="tel" placeholder="07123 456789">
+            </div>
+          </div>
+
+          <label for="feedback-address">Address <span>(optional)</span></label>
+          <input id="feedback-address" name="address" type="text" autocomplete="street-address" placeholder="House number and postcode">
+
+          <label for="feedback-message">Your feedback <span>(required)</span></label>
+          <textarea id="feedback-message" name="message" rows="5" required aria-describedby="feedback-privacy feedback-required-note" placeholder="Tell us what worked well or what could improve..."></textarea>
+
+          <p class="feedback-privacy" id="feedback-privacy">Optional contact details are kept only for this demo. Do not submit sensitive or private information.</p>
+          <button class="feedback-submit" type="submit">Submit feedback</button>
+          <p class="feedback-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <p class="notice">No email address or message service has been configured for this website yet. Add verified contact details before publishing if visitors need to contact an organiser.</p>
+    </section>
+    <footer class="site-footer" aria-label="All website pages">
+      <a href="index.html">Home</a>
+      <a href="environment-information.html">Environment Information</a>
+      <a href="community.html">Community</a>
+      <a href="new-projects.html">New projects</a>
+      <a href="glossary.html">Glossary</a>
+      <a href="donation.html">Donation</a>
+      <a href="about-us.html">About us</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </footer>
+  </main>
+  <script src="apps.js" defer></script>
+</body>
+</html>
